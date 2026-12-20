@@ -1,429 +1,145 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang='en'>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ABDALLAH JELDA | Bartender | Mixologist | Bar Manager</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            obsidian: '#0b0b0c',
-            charcoal: '#141416',
-            gold: {
-              300: '#e8cb8a',
-              400: '#d4af5f',
-              500: '#b88f3d',
-            }
-          },
-          fontFamily: {
-            serif: ['"Playfair Display"', 'Georgia', 'serif'],
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
-  <style>
-    body {
-      background-color: #0b0b0c;
-      color: #f3f1ed;
-    }
-    .gold-gradient {
-      background: linear-gradient(135deg, #f3e0ae 0%, #d4af5f 50%, #9c762b 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    @media print {
-      body {
-        background: #ffffff !important;
-        color: #111111 !important;
-      }
-      .no-print {
-        display: none !important;
-      }
-      .print-card {
-        background: #ffffff !important;
-        border-color: #ddd !important;
-        color: #111111 !important;
-        box-shadow: none !important;
-      }
-      .gold-gradient {
-        -webkit-text-fill-color: #111111 !important;
-        color: #111111 !important;
-      }
-      a {
-        color: #111111 !important;
-        text-decoration: none !important;
-      }
-    }
-  </style>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Abdallah Jelda | Bartender, Mixologist & Bar Manager</title>
+<style>
+body{margin:0;background:#000;color:#eee;font-family:Georgia,serif;line-height:1.7}
+.bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.85)),url('IMG_1306.jpeg') center/cover no-repeat}
+.w{max-width:760px;margin:auto;padding:24px}
+h1,h2{color:#d4af37;font-weight:normal}
+h1{font-size:2em;margin:8px 0}
+h2{border-bottom:1px solid #d4af37;padding-bottom:6px;margin-top:40px;letter-spacing:2px;text-transform:uppercase;font-size:1.1em}
+.c{text-align:center}
+.ph{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:6px;margin:32px 0;border:1px solid #d4af37}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.g img{width:100%;border-radius:4px}
+.j{margin-bottom:22px}
+.j b{color:#d4af37}
+.j small{color:#aaa}
+ul{padding-left:20px;margin:6px 0}
+[lang=ar] ul{padding:0 20px 0 0}
+a.b{display:inline-block;background:#d4af37;color:#000;padding:10px 20px;margin:6px;text-decoration:none;border-radius:4px}
+button{background:none;border:1px solid #d4af37;color:#d4af37;padding:6px 14px;cursor:pointer;float:right}
+[lang=ar]{direction:rtl;text-align:right}
+.ar{display:none}
+</style>
 </head>
-<body class="font-sans antialiased selection:bg-gold-400 selection:text-black">
+<body>
+<div class='bg'></div>
+<div class='w'>
+<button onclick='t()'>عربي / EN</button>
 
-  <!-- Navigation -->
-  <nav class="no-print fixed top-0 inset-x-0 z-40 bg-obsidian/85 backdrop-blur-md border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-      <a href="#top" class="flex items-center gap-3">
-        <img src="logo.jpg" alt="Abdallah Jelda Logo" class="w-9 h-9 rounded-full object-cover border border-gold-400/50" onerror="this.style.display='none'">
-        <span class="font-serif tracking-widest text-sm sm:text-base font-semibold gold-gradient">ABDALLAH JELDA</span>
-      </a>
-      <div class="hidden md:flex items-center gap-7 text-xs uppercase tracking-widest text-neutral-300">
-        <a href="#profile" class="hover:text-gold-300 transition">Profile</a>
-        <a href="#experience" class="hover:text-gold-300 transition">Experience</a>
-        <a href="#gallery" class="hover:text-gold-300 transition">Gallery</a>
-        <a href="#skills" class="hover:text-gold-300 transition">Skills</a>
-        <a href="#education" class="hover:text-gold-300 transition">Education</a>
-        <a href="#references" class="hover:text-gold-300 transition">References</a>
-      </div>
-      <button onclick="window.print()" class="px-4 py-1.5 rounded-full border border-gold-400/60 text-gold-300 hover:bg-gold-400 hover:text-black text-xs uppercase tracking-wider font-medium transition">
-        Print / Save CV
-      </button>
-    </div>
-  </nav>
+<div class='en'>
+<div class='c'><h1>ABDALLAH JELDA</h1><p>Bartender | Mixologist | Bar Manager<br>Al-Tireh, Ramallah, Palestine</p>
+<a class='b' href='https://wa.me/972569988298'>WhatsApp</a><a class='b' href='tel:+972569988298'>+972 56 998 8298</a><a class='b' href='mailto:Jelda626@gmail.com'>Jelda626@gmail.com</a></div>
 
-  <!-- Hero Section -->
-  <header id="top" class="pt-28 pb-16 px-5 border-b border-white/10">
-    <div class="max-w-5xl mx-auto text-center">
-      <div class="mb-6 flex justify-center">
-        <img src="logo.jpg" alt="Abdallah Jelda Logo" class="w-28 h-28 rounded-full object-cover border-2 border-gold-400/60 shadow-lg shadow-gold-500/10" onerror="this.style.display='none'">
-      </div>
-      <h1 class="font-serif text-4xl sm:text-6xl font-bold tracking-wide gold-gradient mb-4">
-        ABDALLAH JELDA
-      </h1>
-      <p class="text-sm sm:text-lg uppercase tracking-[0.25em] text-neutral-300 mb-6">
-        Bartender | Mixologist | Bar Manager
-      </p>
-      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm text-neutral-400">
-        <span>Al-Tireh, Ramallah, Palestine</span>
-        <span class="hidden sm:inline text-gold-400/50">|</span>
-        <a href="tel:+972569988298" class="hover:text-gold-300 transition">+972 56 998 8298</a>
-        <span class="hidden sm:inline text-gold-400/50">|</span>
-        <a href="mailto:Jelda626@gmail.com" class="hover:text-gold-300 transition">Jelda626@gmail.com</a>
-      </div>
-    </div>
-  </header>
+<h2>Professional Profile</h2>
+<p>Bartender, Bar Manager and cocktail creator with several years of hands-on experience in restaurants, cocktail bars, lounges and a poolside venue across Palestine. Builds cocktail menus and food pairings, and is strong in signature drink creation, classic and modern mixology, free-pour technique and flavour balancing. Has created hundreds of original cocktails over the years, and regular guests keep coming back for his drinks.</p>
+<p>Experienced in running a bar day to day: leading small teams, managing stock and keeping drink quality and service consistent at 100 to 300 guests a night. Has held bar manager roles at DRIFT Restaurant & Bar, The Eye Bar, The Rooftop and Black Pepper, and bartending roles at TITTO'S Bar, SnowBar Garden, Tunnel 301 and Berlin Pub.</p>
+<p>Attentive, professional, reliable and welcoming, with a focus on personal service, creativity and memorable guest experiences. Trained through the European Bartender School's Essentials of Bartending course and in music performance at Dar Al Kalima. Seeking a Bar Manager or senior bartender position at a quality venue in Ramallah.</p>
+<img class='ph' src='IMG_1291.jpeg'>
 
-  <main class="max-w-5xl mx-auto px-5 py-16 space-y-20">
+<h2>Additional Professional Strengths</h2>
+<p>Combines operational bar management with creative mixology, menu development and guest-focused service. Experienced in developing distinctive cocktail experiences that combine flavour, aroma, presentation and atmosphere. Able to contribute to a venue's identity through original drinks, creative concepts and consistent service standards.</p>
+<img class='ph' src='IMG_1292.jpeg'>
 
-    <!-- PROFESSIONAL PROFILE -->
-    <section id="profile" class="scroll-mt-24">
-      <h2 class="font-serif text-2xl sm:text-3xl text-gold-300 tracking-wide mb-6 pb-3 border-b border-gold-400/20">
-        PROFESSIONAL PROFILE
-      </h2>
-      <div class="space-y-4 text-neutral-300 leading-relaxed text-[15px] sm:text-base">
-        <p>
-          Bartender, Bar Manager and cocktail creator with several years of hands-on experience in restaurants, cocktail bars, lounges and a poolside venue across Palestine. Builds cocktail menus and food pairings, and is strong in signature drink creation, classic and modern mixology, free-pour technique and flavour balancing. Has created hundreds of original cocktails over the years, and regular guests keep coming back for his drinks.
-        </p>
-        <p>
-          Experienced in running a bar day to day: leading small teams, managing stock and keeping drink quality and service consistent at 100 to 300 guests a night. Has held bar manager roles at DRIFT Restaurant & Bar, The Eye Bar, The Rooftop and Black Pepper, and bartending roles at TITTO’S Bar, SnowBar Garden, Tunnel 301 and Berlin Pub.
-        </p>
-        <p>
-          Attentive, professional, reliable and welcoming, with a focus on personal service, creativity and memorable guest experiences. Trained through the European Bartender School’s Essentials of Bartending course and in music performance at Dar Al Kalima. Seeking a Bar Manager or senior bartender position at a quality venue in Ramallah.
-        </p>
-      </div>
+<h2>Professional Experience</h2>
+<div class='j'><b>Bar Manager | DRIFT Restaurant & Bar</b><br><small>Ramallah, Palestine | Jan 2026 to Jun 2026 (6-month contract)</small>
+<ul><li>Led the bar team and ran daily bar operations for a restaurant serving around 120 guests per night.</li><li>Kept drink quality and service standards consistent across the whole menu.</li><li>Managed stock and supplies so the bar was always ready for service.</li><li>Worked closely with the kitchen and floor team to support the overall guest experience.</li><li>Supported smooth coordination between bar and restaurant operations during busy service periods.</li><li>Maintained professional service standards and consistency throughout daily operations.</li></ul></div>
+<div class='j'><b>Bar Manager | The Eye Bar (cocktail bar)</b><br><small>Ramallah, Palestine | 8-month contract</small>
+<ul><li>Managed a cocktail bar serving around 100 guests per night and supervised one team member.</li><li>Created and served cocktails while keeping drink quality and service consistent.</li><li>Contributed to the overall cocktail experience through preparation, presentation and attentive guest service.</li><li>Maintained day-to-day bar organisation and supported efficient service.</li></ul></div>
+<img class='ph' src='IMG_1293.jpeg'>
+<div class='j'><b>Bar Manager | The Rooftop</b><br><small>Al-Tireh, Ramallah, Palestine | 6-month contract</small>
+<ul><li>Managed the bar and led a team of two.</li><li>Delivered daily service for around 150 guests per night while keeping standards high.</li><li>Designed the bar's cocktail menu.</li><li>Developed cocktail offerings to complement the venue's atmosphere and guest preferences.</li><li>Oversaw cocktail preparation, presentation and consistency throughout service.</li></ul></div>
+<div class='j'><b>Bartender | TITTO'S Bar</b><br><small>Haifa | 2023</small>
+<ul><li>Delivered professional bar service in a fast-paced venue.</li><li>Prepared a full range of drinks quickly and consistently during busy service.</li><li>Maintained attention to detail, drink quality and guest satisfaction.</li><li>Adapted to a busy hospitality environment while maintaining professional service standards.</li></ul></div>
+<img class='ph' src='IMG_1294.jpeg'>
+<div class='j'><b>Bartender | SnowBar Garden: Pool, Restaurant & Bar</b><br><small>Ramallah, Palestine | 2021 to 2023</small>
+<ul><li>Crafted signature cocktails for a busy pool, restaurant and bar venue.</li><li>Served up to about 300 guests per night while keeping drink quality consistent.</li><li>Maintained bar operations and stock as part of a large service team.</li><li>Created my own cocktail recipes and sold them to guests.</li><li>Contributed original drink ideas and signature creations to the venue's beverage offering.</li><li>Delivered efficient, high-volume service while maintaining presentation and flavour consistency.</li></ul></div>
+<div class='j'><b>Bartender | Tunnel 301</b><br><small>Bethlehem, Palestine | 2020 to 2021</small>
+<ul><li>Prepared classic and signature cocktails, including creative and presentation-focused drinks.</li><li>Gave attentive, personal service to guests in a lounge setting.</li><li>Worked closely with the team to create a welcoming atmosphere and a smooth service.</li><li>Designed the venue's cocktail menu.</li><li>Developed and presented creative cocktail concepts with an emphasis on originality, flavour and visual appeal.</li><li>Worked with theatrical cocktail presentation, including smoke effects and aromatic garnishes.</li><li>Used creative glassware and unconventional serving styles to create distinctive guest experiences.</li><li>Focused on the visual identity of cocktails through presentation, garnishing and attention to detail.</li><li>Contributed to innovative signature cocktail experiences that combined mixology, creativity and presentation.</li></ul></div>
+<img class='ph' src='IMG_1295.jpeg'>
+<div class='j'><b>Bar Manager | Black Pepper</b><br><small>Bethlehem, Palestine | 2017 to 2019</small>
+<ul><li>Supervised bar staff and supported them during service.</li><li>Managed inventory and kept daily operations running smoothly.</li><li>Maintained quality and consistency in service and in every drink prepared.</li><li>Designed the bar's cocktail menu.</li><li>Supported staff performance and efficient bar organisation.</li><li>Contributed to the venue's beverage identity through cocktail menu development.</li></ul></div>
+<div class='j'><b>Bartender | Berlin Pub</b><br><small>Ramallah, Palestine | 2016 to 2017</small>
+<ul><li>Built a professional bartending foundation through hands-on drink preparation and daily bar work.</li><li>Served a diverse clientele and developed strong guest service and communication skills.</li><li>Developed practical experience in bar operations, beverage preparation and hospitality.</li><li>Established a foundation in professional teamwork and customer-focused service.</li></ul></div>
+<img class='ph' src='IMG_1296.jpeg'>
 
-      <div class="mt-8 p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-        <h3 class="font-serif text-lg text-gold-300 mb-3">Additional Professional Strengths</h3>
-        <p class="text-neutral-300 leading-relaxed text-[15px]">
-          Combines operational bar management with creative mixology, menu development and guest-focused service. Experienced in developing distinctive cocktail experiences that combine flavour, aroma, presentation and atmosphere. Able to contribute to a venue’s identity through original drinks, creative concepts and consistent service standards.
-        </p>
-      </div>
-    </section>
+<h2>Training and Education</h2>
+<p><b style='color:#d4af37'>The Essentials of Bartending</b><br>European Bartender School (online) | Completed 23 February 2020 | Grade: 84%<br>Drink-mixing techniques, free-pour skills, flavour balancing, palate training, 30+ classic and modern cocktail recipes, cocktail production methods, history of bartending, bar equipment and terminology.</p>
+<p><b style='color:#d4af37'>Music Performance</b><br>Dar Al Kalima, Bethlehem, Palestine | 2018 to 2021</p>
 
-    <!-- PROFESSIONAL EXPERIENCE -->
-    <section id="experience" class="scroll-mt-24">
-      <h2 class="font-serif text-2xl sm:text-3xl text-gold-300 tracking-wide mb-8 pb-3 border-b border-gold-400/20">
-        PROFESSIONAL EXPERIENCE
-      </h2>
+<h2>Core Skills</h2>
+<ul><li>Mixology and cocktail craft</li><li>Cocktail creation and menu development</li><li>Food and cocktail pairing</li><li>Signature drink creation and presentation</li><li>Free-pour technique and flavour balancing</li><li>Bar operations and stock control</li><li>Team leadership and staff supervision</li><li>High-volume service</li><li>Guest service and hospitality</li><li>Creativity</li><li>Time management</li><li>Communication</li><li>Public speaking</li><li>Creative cocktail presentation</li><li>Experimental mixology</li><li>Smoke effects and aromatic garnishing</li><li>Innovative beverage concepts</li><li>Cocktail visual presentation</li><li>Beverage menu development</li><li>Service quality and consistency</li><li>Bar team coordination</li><li>Guest experience development</li></ul>
+<img class='ph' src='IMG_1299.jpeg'>
 
-      <div class="space-y-8">
-        <!-- Job 1 -->
-        <article class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-4">
-            <h3 class="font-serif text-xl text-white">Bar Manager | <span class="text-gold-300">DRIFT Restaurant & Bar</span>, Ramallah, Palestine</h3>
-            <span class="text-xs uppercase tracking-wider text-neutral-400">Jan 2026 – Jun 2026 (6-month contract)</span>
-          </div>
-          <ul class="list-disc list-inside space-y-2 text-neutral-300 text-[15px] leading-relaxed">
-            <li>Led the bar team and ran daily bar operations for a restaurant serving around 120 guests per night.</li>
-            <li>Kept drink quality and service standards consistent across the whole menu.</li>
-            <li>Managed stock and supplies so the bar was always ready for service.</li>
-            <li>Worked closely with the kitchen and floor team to support the overall guest experience.</li>
-            <li>Supported smooth coordination between bar and restaurant operations during busy service periods.</li>
-            <li>Maintained professional service standards and consistency throughout daily operations.</li>
-          </ul>
-        </article>
+<h2>Languages</h2>
+<p>Arabic: native.<br>English: professional.</p>
 
-        <!-- Job 2 -->
-        <article class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-4">
-            <h3 class="font-serif text-xl text-white">Bar Manager | <span class="text-gold-300">The Eye Bar</span> (cocktail bar), Ramallah, Palestine</h3>
-            <span class="text-xs uppercase tracking-wider text-neutral-400">8-month contract</span>
-          </div>
-          <ul class="list-disc list-inside space-y-2 text-neutral-300 text-[15px] leading-relaxed">
-            <li>Managed a cocktail bar serving around 100 guests per night and supervised one team member.</li>
-            <li>Created and served cocktails while keeping drink quality and service consistent.</li>
-            <li>Contributed to the overall cocktail experience through preparation, presentation and attentive guest service.</li>
-            <li>Maintained day-to-day bar organisation and supported efficient service.</li>
-          </ul>
-        </article>
+<h2>References</h2>
+<p>Nickolas Marouf, Owner, SnowBar<br>Ameer Abo Mohor, Owner, Black Pepper<br><small>Contact details available on request.</small></p>
+</div>
 
-        <!-- Job 3 -->
-        <article class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-4">
-            <h3 class="font-serif text-xl text-white">Bar Manager | <span class="text-gold-300">The Rooftop</span>, Al-Tireh, Ramallah, Palestine</h3>
-            <span class="text-xs uppercase tracking-wider text-neutral-400">6-month contract</span>
-          </div>
-          <ul class="list-disc list-inside space-y-2 text-neutral-300 text-[15px] leading-relaxed">
-            <li>Managed the bar and led a team of two.</li>
-            <li>Delivered daily service for around 150 guests per night while keeping standards high.</li>
-            <li>Designed the bar’s cocktail menu.</li>
-            <li>Developed cocktail offerings to complement the venue’s atmosphere and guest preferences.</li>
-            <li>Oversaw cocktail preparation, presentation and consistency throughout service.</li>
-          </ul>
-        </article>
+<div class='ar' lang='ar'>
+<div class='c'><h1>عبدالله جلدة</h1><p>بارتندر | ميكسولوجست | مدير بار<br>الطيرة، رام الله، فلسطين</p>
+<a class='b' href='https://wa.me/972569988298'>واتساب</a><a class='b' href='tel:+972569988298'>0569988298</a><a class='b' href='mailto:Jelda626@gmail.com'>Jelda626@gmail.com</a></div>
 
-        <!-- Job 4 -->
-        <article class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-4">
-            <h3 class="font-serif text-xl text-white">Bartender | <span class="text-gold-300">TITTO’S Bar</span>, Haifa</h3>
-            <span class="text-xs uppercase tracking-wider text-neutral-400">2023</span>
-          </div>
-          <ul class="list-disc list-inside space-y-2 text-neutral-300 text-[15px] leading-relaxed">
-            <li>Delivered professional bar service in a fast-paced venue.</li>
-            <li>Prepared a full range of drinks quickly and consistently during busy service.</li>
-            <li>Maintained attention to detail, drink quality and guest satisfaction.</li>
-            <li>Adapted to a busy hospitality environment while maintaining professional service standards.</li>
-          </ul>
-        </article>
+<h2>النبذة المهنية</h2>
+<p>بارتندر ومدير بار ومبتكر كوكتيلات بخبرة عملية لسنوات في مطاعم وبارات كوكتيل ولاونجات ومكان بمسبح في فلسطين. بصمم قوائم الكوكتيل وتوافقها مع الأكل، وقوي في ابتكار المشروبات المميزة، وفي الميكسولوجي الكلاسيكي والحديث، وتقنية الصب الحر، وتوازن النكهات. ابتكرت مئات الكوكتيلات الأصلية على مر السنين، والزبائن الدائمين بيرجعوا عشان مشروباتي.</p>
+<p>عندي خبرة بإدارة البار يوماً بيوم: قيادة فرق صغيرة، وإدارة المخزون، والحفاظ على جودة المشروبات والخدمة بشكل ثابت مع 100 إلى 300 زبون بالليلة. اشتغلت مدير بار في DRIFT Restaurant & Bar وThe Eye Bar وThe Rooftop وBlack Pepper، وبارتندر في TITTO'S Bar وSnowBar Garden وTunnel 301 وBerlin Pub.</p>
+<p>منتبه ومحترف وموثوق ومضياف، مع تركيز على الخدمة الشخصية والإبداع وتجارب لا تننسى للزبائن. تدربت من خلال دورة Essentials of Bartending من المدرسة الأوروبية للبارتندرز، ودرست الأداء الموسيقي في دار الكلمة. بدور على وظيفة مدير بار أو بارتندر أول في مكان مميز في رام الله.</p>
+<img class='ph' src='IMG_1291.jpeg'>
 
-        <!-- Job 5 -->
-        <article class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-4">
-            <h3 class="font-serif text-xl text-white">Bartender | <span class="text-gold-300">SnowBar Garden: Pool, Restaurant & Bar</span>, Ramallah, Palestine</h3>
-            <span class="text-xs uppercase tracking-wider text-neutral-400">2021 – 2023</span>
-          </div>
-          <ul class="list-disc list-inside space-y-2 text-neutral-300 text-[15px] leading-relaxed">
-            <li>Crafted signature cocktails for a busy pool, restaurant and bar venue.</li>
-            <li>Served up to about 300 guests per night while keeping drink quality consistent.</li>
-            <li>Maintained bar operations and stock as part of a large service team.</li>
-            <li>Created my own cocktail recipes and sold them to guests.</li>
-            <li>Contributed original drink ideas and signature creations to the venue’s beverage offering.</li>
-            <li>Delivered efficient, high-volume service while maintaining presentation and flavour consistency.</li>
-          </ul>
-        </article>
+<h2>نقاط قوة إضافية</h2>
+<p>بجمع بين إدارة البار التشغيلية والميكسولوجي الإبداعي وتطوير القوائم والخدمة المركزة على الزبون. عندي خبرة بتطوير تجارب كوكتيل مميزة بتجمع النكهة والرائحة والتقديم والأجواء. بقدر أساهم ببناء هوية المكان من خلال مشروبات أصلية وأفكار إبداعية ومعايير خدمة ثابتة.</p>
+<img class='ph' src='IMG_1292.jpeg'>
 
-        <!-- Job 6 -->
-        <article class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-4">
-            <h3 class="font-serif text-xl text-white">Bartender | <span class="text-gold-300">Tunnel 301</span>, Bethlehem, Palestine</h3>
-            <span class="text-xs uppercase tracking-wider text-neutral-400">2020 – 2021</span>
-          </div>
-          <ul class="list-disc list-inside space-y-2 text-neutral-300 text-[15px] leading-relaxed">
-            <li>Prepared classic and signature cocktails, including creative and presentation-focused drinks.</li>
-            <li>Gave attentive, personal service to guests in a lounge setting.</li>
-            <li>Worked closely with the team to create a welcoming atmosphere and a smooth service.</li>
-            <li>Designed the venue’s cocktail menu.</li>
-            <li>Developed and presented creative cocktail concepts with an emphasis on originality, flavour and visual appeal.</li>
-            <li>Worked with theatrical cocktail presentation, including smoke effects and aromatic garnishes.</li>
-            <li>Used creative glassware and unconventional serving styles to create distinctive guest experiences.</li>
-            <li>Focused on the visual identity of cocktails through presentation, garnishing and attention to detail.</li>
-            <li>Contributed to innovative signature cocktail experiences that combined mixology, creativity and presentation.</li>
-          </ul>
-        </article>
+<h2>الخبرة المهنية</h2>
+<div class='j'><b>مدير بار | DRIFT Restaurant & Bar</b><br><small>رام الله، فلسطين | كانون الثاني 2026 إلى حزيران 2026 (عقد 6 شهور)</small>
+<ul><li>قدت فريق البار وأدرت العمليات اليومية لمطعم بحوالي 120 زبون بالليلة.</li><li>حافظت على ثبات جودة المشروبات ومعايير الخدمة على القائمة كلها.</li><li>أدرت المخزون والمستلزمات عشان البار يكون جاهز دايماً للخدمة.</li><li>اشتغلت عن قرب مع المطبخ وفريق الصالة لدعم تجربة الزبون.</li><li>دعمت التنسيق السلس بين البار والمطعم وقت الازدحام.</li><li>حافظت على معايير خدمة محترفة وثابتة طول العمليات اليومية.</li></ul></div>
+<div class='j'><b>مدير بار | The Eye Bar (بار كوكتيل)</b><br><small>رام الله، فلسطين | عقد 8 شهور</small>
+<ul><li>أدرت بار كوكتيل بحوالي 100 زبون بالليلة وأشرفت على موظف واحد.</li><li>حضّرت وقدمت الكوكتيلات مع الحفاظ على ثبات الجودة والخدمة.</li><li>ساهمت بتجربة الكوكتيل ككل من خلال التحضير والتقديم والاهتمام بالزبون.</li><li>حافظت على تنظيم البار اليومي ودعمت كفاءة الخدمة.</li></ul></div>
+<img class='ph' src='IMG_1293.jpeg'>
+<div class='j'><b>مدير بار | The Rooftop</b><br><small>الطيرة، رام الله، فلسطين | عقد 6 شهور</small>
+<ul><li>أدرت البار وقدت فريق من اثنين.</li><li>قدمت الخدمة اليومية لحوالي 150 زبون بالليلة مع الحفاظ على مستوى عالي.</li><li>صممت قائمة الكوكتيل للبار.</li><li>طورت عروض الكوكتيل لتناسب أجواء المكان وذوق الزبائن.</li><li>أشرفت على تحضير الكوكتيلات وتقديمها وثبات جودتها طول الخدمة.</li></ul></div>
+<div class='j'><b>بارتندر | TITTO'S Bar</b><br><small>حيفا | 2023</small>
+<ul><li>قدمت خدمة بار محترفة في مكان سريع الإيقاع.</li><li>حضّرت مجموعة كاملة من المشروبات بسرعة وثبات وقت الازدحام.</li><li>حافظت على الدقة وجودة المشروبات ورضا الزبائن.</li><li>تأقلمت مع بيئة ضيافة مزدحمة مع الحفاظ على معايير خدمة محترفة.</li></ul></div>
+<img class='ph' src='IMG_1294.jpeg'>
+<div class='j'><b>بارتندر | SnowBar Garden: مسبح ومطعم وبار</b><br><small>رام الله، فلسطين | 2021 إلى 2023</small>
+<ul><li>صنعت كوكتيلات مميزة لمكان مزدحم فيه مسبح ومطعم وبار.</li><li>خدمت حتى حوالي 300 زبون بالليلة مع ثبات الجودة.</li><li>حافظت على عمليات البار والمخزون ضمن فريق خدمة كبير.</li><li>ابتكرت وصفات كوكتيل خاصة فيّ وبعتها للزبائن.</li><li>قدمت أفكار مشروبات أصلية وابتكارات مميزة لقائمة المشروبات بالمكان.</li><li>قدمت خدمة سريعة وبحجم كبير مع الحفاظ على التقديم وثبات النكهة.</li></ul></div>
+<div class='j'><b>بارتندر | Tunnel 301</b><br><small>بيت لحم، فلسطين | 2020 إلى 2021</small>
+<ul><li>حضّرت كوكتيلات كلاسيكية ومميزة، منها مشروبات إبداعية تركز على التقديم.</li><li>قدمت خدمة شخصية ومنتبهة للزبائن في أجواء لاونج.</li><li>اشتغلت عن قرب مع الفريق لخلق أجواء مرحبة وخدمة سلسة.</li><li>صممت قائمة الكوكتيل للمكان.</li><li>طورت وقدمت أفكار كوكتيل إبداعية تركز على الأصالة والنكهة والجمال البصري.</li><li>اشتغلت على تقديم الكوكتيل بشكل استعراضي، منه مؤثرات الدخان والزينة العطرية.</li><li>استخدمت أكواب إبداعية وطرق تقديم غير تقليدية لتجارب مميزة للزبائن.</li><li>ركزت على الهوية البصرية للكوكتيلات من خلال التقديم والتزيين والاهتمام بالتفاصيل.</li><li>ساهمت بتجارب كوكتيل مبتكرة جمعت الميكسولوجي والإبداع والتقديم.</li></ul></div>
+<img class='ph' src='IMG_1295.jpeg'>
+<div class='j'><b>مدير بار | Black Pepper</b><br><small>بيت لحم، فلسطين | 2017 إلى 2019</small>
+<ul><li>أشرفت على موظفي البار ودعمتهم وقت الخدمة.</li><li>أدرت المخزون وخليت العمليات اليومية ماشية بسلاسة.</li><li>حافظت على جودة وثبات الخدمة وكل مشروب انحضّر.</li><li>صممت قائمة الكوكتيل للبار.</li><li>دعمت أداء الموظفين وتنظيم البار بكفاءة.</li><li>ساهمت بهوية المشروبات للمكان من خلال تطوير قائمة الكوكتيل.</li></ul></div>
+<div class='j'><b>بارتندر | Berlin Pub</b><br><small>رام الله، فلسطين | 2016 إلى 2017</small>
+<ul><li>بنيت أساس مهني بالبارتندنج من خلال تحضير المشروبات والعمل اليومي بالبار.</li><li>خدمت زبائن متنوعين وطورت مهارات قوية بخدمة الزبائن والتواصل.</li><li>اكتسبت خبرة عملية بعمليات البار وتحضير المشروبات والضيافة.</li><li>أسست قاعدة بالعمل الجماعي المحترف والخدمة المركزة على الزبون.</li></ul></div>
+<img class='ph' src='IMG_1296.jpeg'>
 
-        <!-- Job 7 -->
-        <article class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-4">
-            <h3 class="font-serif text-xl text-white">Bar Manager | <span class="text-gold-300">Black Pepper</span>, Bethlehem, Palestine</h3>
-            <span class="text-xs uppercase tracking-wider text-neutral-400">2017 – 2019</span>
-          </div>
-          <ul class="list-disc list-inside space-y-2 text-neutral-300 text-[15px] leading-relaxed">
-            <li>Supervised bar staff and supported them during service.</li>
-            <li>Managed inventory and kept daily operations running smoothly.</li>
-            <li>Maintained quality and consistency in service and in every drink prepared.</li>
-            <li>Designed the bar’s cocktail menu.</li>
-            <li>Supported staff performance and efficient bar organisation.</li>
-            <li>Contributed to the venue’s beverage identity through cocktail menu development.</li>
-          </ul>
-        </article>
+<h2>التدريب والتعليم</h2>
+<p><b style='color:#d4af37'>The Essentials of Bartending</b><br>المدرسة الأوروبية للبارتندرز (أونلاين) | أنهيتها بتاريخ 23 شباط 2020 | العلامة: 84%<br>تقنيات خلط المشروبات، الصب الحر، توازن النكهات، تدريب الحنك، أكثر من 30 وصفة كوكتيل كلاسيكية وحديثة، طرق إنتاج الكوكتيل، تاريخ البارتندنج، معدات البار ومصطلحاته.</p>
+<p><b style='color:#d4af37'>الأداء الموسيقي</b><br>دار الكلمة، بيت لحم، فلسطين | 2018 إلى 2021</p>
 
-        <!-- Job 8 -->
-        <article class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-4">
-            <h3 class="font-serif text-xl text-white">Bartender | <span class="text-gold-300">Berlin Pub</span>, Ramallah, Palestine</h3>
-            <span class="text-xs uppercase tracking-wider text-neutral-400">2016 – 2017</span>
-          </div>
-          <ul class="list-disc list-inside space-y-2 text-neutral-300 text-[15px] leading-relaxed">
-            <li>Built a professional bartending foundation through hands-on drink preparation and daily bar work.</li>
-            <li>Served a diverse clientele and developed strong guest service and communication skills.</li>
-            <li>Developed practical experience in bar operations, beverage preparation and hospitality.</li>
-            <li>Established a foundation in professional teamwork and customer-focused service.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+<h2>المهارات الأساسية</h2>
+<ul><li>الميكسولوجي وفن الكوكتيل</li><li>ابتكار الكوكتيلات وتطوير القوائم</li><li>توافق الأكل مع الكوكتيل</li><li>ابتكار المشروبات المميزة وتقديمها</li><li>الصب الحر وتوازن النكهات</li><li>عمليات البار والتحكم بالمخزون</li><li>قيادة الفريق والإشراف على الموظفين</li><li>الخدمة بحجم كبير</li><li>خدمة الزبائن والضيافة</li><li>الإبداع</li><li>إدارة الوقت</li><li>التواصل</li><li>التحدث أمام الجمهور</li><li>تقديم الكوكتيل بشكل إبداعي</li><li>الميكسولوجي التجريبي</li><li>مؤثرات الدخان والزينة العطرية</li><li>أفكار مشروبات مبتكرة</li><li>العرض البصري للكوكتيل</li><li>تطوير قوائم المشروبات</li><li>جودة الخدمة وثباتها</li><li>تنسيق فريق البار</li><li>تطوير تجربة الزبون</li></ul>
+<img class='ph' src='IMG_1299.jpeg'>
 
-    <!-- COCKTAIL GALLERY (Uses exact attached filenames) -->
-    <section id="gallery" class="no-print scroll-mt-24">
-      <h2 class="font-serif text-2xl sm:text-3xl text-gold-300 tracking-wide mb-3 pb-3 border-b border-gold-400/20">
-        SIGNATURE COCKTAILS GALLERY
-      </h2>
-      <p class="text-sm text-neutral-400 mb-8">
-        Click any photo to view full size.
-      </p>
+<h2>اللغات</h2>
+<p>العربية: لغة أم.<br>الإنجليزية: احترافية.</p>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
-        <button onclick="openLightbox('IMG_1306.jpeg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1306.jpeg" alt="Cocktail IMG_1306" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-        <button onclick="openLightbox('IMG_1305.jpeg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1305.jpeg" alt="Cocktail IMG_1305" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-        <button onclick="openLightbox('IMG_1304.jpg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1304.jpg" alt="Cocktail IMG_1304" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-        <button onclick="openLightbox('IMG_1303.jpeg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1303.jpeg" alt="Cocktail IMG_1303" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-        <button onclick="openLightbox('IMG_1302.jpeg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1302.jpeg" alt="Cocktail IMG_1302" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-        <button onclick="openLightbox('IMG_1301.jpeg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1301.jpeg" alt="Cocktail IMG_1301" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-        <button onclick="openLightbox('IMG_1300.jpeg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1300.jpeg" alt="Cocktail IMG_1300" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-        <button onclick="openLightbox('IMG_1299.jpeg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1299.jpeg" alt="Cocktail IMG_1299" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-        <button onclick="openLightbox('IMG_1296.jpg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1296.jpg" alt="Cocktail IMG_1296" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-        <button onclick="openLightbox('IMG_1295.jpeg')" class="group relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-charcoal">
-          <img src="IMG_1295.jpeg" alt="Cocktail IMG_1295" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy">
-        </button>
-      </div>
-    </section>
+<h2>المراجع</h2>
+<p>نيكولاس معروف، مالك SnowBar<br>أمير أبو مخور، مالك Black Pepper<br><small>بيانات التواصل متوفرة عند الطلب.</small></p>
+</div>
 
-    <!-- TRAINING AND EDUCATION -->
-    <section id="education" class="scroll-mt-24">
-      <h2 class="font-serif text-2xl sm:text-3xl text-gold-300 tracking-wide mb-6 pb-3 border-b border-gold-400/20">
-        TRAINING AND EDUCATION
-      </h2>
-      <div class="grid md:grid-cols-2 gap-6">
-        <div class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <h3 class="font-serif text-xl text-white mb-1">The Essentials of Bartending</h3>
-          <p class="text-sm text-gold-300 mb-3">European Bartender School (online) | Completed 23 February 2020 | Grade: 84%</p>
-          <p class="text-neutral-300 text-[15px] leading-relaxed">
-            Drink-mixing techniques, free-pour skills, flavour balancing, palate training, 30+ classic and modern cocktail recipes, cocktail production methods, history of bartending, bar equipment and terminology.
-          </p>
-        </div>
-        <div class="p-6 rounded-xl bg-charcoal border border-white/10 print-card">
-          <h3 class="font-serif text-xl text-white mb-1">Music Performance</h3>
-          <p class="text-sm text-gold-300 mb-3">Dar Al Kalima, Bethlehem, Palestine | 2018 – 2021</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- CORE SKILLS -->
-    <section id="skills" class="scroll-mt-24">
-      <h2 class="font-serif text-2xl sm:text-3xl text-gold-300 tracking-wide mb-6 pb-3 border-b border-gold-400/20">
-        CORE SKILLS
-      </h2>
-      <div class="flex flex-wrap gap-2.5">
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Mixology and cocktail craft</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Cocktail creation and menu development</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Food and cocktail pairing</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Signature drink creation and presentation</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Free-pour technique and flavour balancing</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Bar operations and stock control</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Team leadership and staff supervision</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">High-volume service</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Guest service and hospitality</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Creativity</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Time management</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Communication</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Public speaking</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Creative cocktail presentation</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Experimental mixology</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Smoke effects and aromatic garnishing</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Innovative beverage concepts</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Cocktail visual presentation</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Beverage menu development</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Service quality and consistency</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Bar team coordination</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-charcoal border border-gold-400/30 text-sm text-neutral-200 print-card">Guest experience development</span>
-      </div>
-    </section>
-
-    <!-- LANGUAGES & REFERENCES -->
-    <div class="grid md:grid-cols-3 gap-10">
-      <section id="languages" class="scroll-mt-24">
-        <h2 class="font-serif text-2xl text-gold-300 tracking-wide mb-6 pb-3 border-b border-gold-400/20">
-          LANGUAGES
-        </h2>
-        <ul class="space-y-3 text-neutral-300 text-[15px]">
-          <li class="p-4 rounded-xl bg-charcoal border border-white/10 print-card">Arabic: native.</li>
-          <li class="p-4 rounded-xl bg-charcoal border border-white/10 print-card">English: professional.</li>
-        </ul>
-      </section>
-
-      <section id="references" class="md:col-span-2 scroll-mt-24">
-        <h2 class="font-serif text-2xl text-gold-300 tracking-wide mb-6 pb-3 border-b border-gold-400/20">
-          REFERENCES
-        </h2>
-        <div class="grid sm:grid-cols-2 gap-4">
-          <div class="p-5 rounded-xl bg-charcoal border border-white/10 print-card">
-            <p class="font-serif text-lg text-white">Nickolas Marouf</p>
-            <p class="text-sm text-gold-300 mb-2">Owner, SnowBar</p>
-            <p class="text-sm text-neutral-400"><a href="tel:+19703055978" class="hover:text-gold-300 transition">+1 (970) 305-5978</a></p>
-            <p class="text-sm text-neutral-400"><a href="mailto:Nickmarouf@hotmail.com" class="hover:text-gold-300 transition">Nickmarouf@hotmail.com</a></p>
-          </div>
-          <div class="p-5 rounded-xl bg-charcoal border border-white/10 print-card">
-            <p class="font-serif text-lg text-white">Ameer Abo Mohor</p>
-            <p class="text-sm text-gold-300 mb-2">Owner, Black Pepper</p>
-            <p class="text-sm text-neutral-400"><a href="tel:+972595260087" class="hover:text-gold-300 transition">+972 59-526-0087</a></p>
-            <p class="text-sm text-neutral-400"><a href="mailto:Ameerabumohor20@gmail.com" class="hover:text-gold-300 transition">Ameerabumohor20@gmail.com</a></p>
-          </div>
-        </div>
-      </section>
-    </div>
-
-  </main>
-
-  <footer class="no-print border-t border-white/10 py-8 text-center text-xs text-neutral-500">
-    © 2026 Abdallah Jelda. All rights reserved.
-  </footer>
-
-  <!-- Lightbox Modal -->
-  <div id="lightbox" class="no-print fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm items-center justify-center p-4" onclick="closeLightbox()">
-    <button onclick="closeLightbox()" class="absolute top-5 right-6 text-white/80 hover:text-gold-300 text-3xl font-light">×</button>
-    <img id="lightbox-img" src="" alt="Full size cocktail" class="max-h-[90vh] max-w-[95vw] rounded-lg border border-gold-400/30 shadow-2xl" onclick="event.stopPropagation()">
-  </div>
-
-  <script>
-    function openLightbox(src) {
-      const box = document.getElementById('lightbox');
-      const img = document.getElementById('lightbox-img');
-      img.src = src;
-      box.classList.remove('hidden');
-      box.classList.add('flex');
-    }
-    function closeLightbox() {
-      const box = document.getElementById('lightbox');
-      box.classList.add('hidden');
-      box.classList.remove('flex');
-    }
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeLightbox();
-    });
-  </script>
+<div class='g'>
+<img src='IMG_1300.jpeg'><img src='IMG_1301.jpeg'><img src='IMG_1302.jpeg'><img src='IMG_1303.jpeg'><img src='IMG_1305.jpeg'><img src='IMG_1290.jpeg'>
+</div>
+</div>
+<script>
+function t(){var e=document.querySelector('.en'),a=document.querySelector('.ar');
+var s=e.style.display=='none';e.style.display=s?'block':'none';a.style.display=s?'none':'block'}
+</script>
 </body>
 </html>
